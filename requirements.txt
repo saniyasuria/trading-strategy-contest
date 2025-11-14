@@ -1,0 +1,3 @@
+base-bot-template
+numpy
+pandas
